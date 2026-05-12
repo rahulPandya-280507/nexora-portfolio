@@ -1,0 +1,11 @@
+@use '../../styles/abstracts/variables' as *;
+
+.footer {
+  padding: $space-lg 0;
+
+  border-top: 1px solid $border-color;
+
+  &__container {
+    text-align: center;
+  }
+}

@@ -1,0 +1,29 @@
+@use '../abstracts/variables' as *;
+
+body {
+  background-color: $bg-primary;
+  color: $text-primary;
+
+  font-family: $font-body;
+
+  line-height: 1.6;
+
+  overflow-x: hidden;
+
+  min-height: 100vh;
+
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.container {
+  width: min(90%, $container-width);
+  margin-inline: auto;
+}
+
+section {
+  padding: $space-xl 0;
+}
